@@ -6,6 +6,4 @@ UFABC vai acabar comigo
 
 Vai um café? ☕
 
-(minha princesa escolheu minha foto de perfil)
-
-
+QA no horário de trabalho e curioso em Cybersec nas horas vagas
