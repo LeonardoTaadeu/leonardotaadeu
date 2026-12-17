@@ -1,4 +1,4 @@
 # Leonardo Tadeu
 
-**`QA && CyberSec && a lot coffee ☕`**
+QA && CyberSec && a lot coffee ☕
 
